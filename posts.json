@@ -1153,5 +1153,16 @@
     "scheduledFor": "2026-12-27T04:10:00Z",
     "title": "The moon watch",
     "width": 1600
+  },
+  {
+    "number": 106,
+    "date": "2026-12-27",
+    "title": "The sled repair shop",
+    "caption": "Opened the sled repair shop before dawn. Three sleds are in, the longest runner measures 42 cm, and exactly one of them squeaks — so I have tightened everything except the squeak, which now sounds intentional.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a charcoal-grey wool peacoat with brass buttons, a plum knitted scarf, a rust-red ear-flap trapper hat, cream mittens and brown boots with her fine paintbrush tucked into her coat pocket, stands upright in wide side profile in a snowy pine clearing before dawn reaching up to adjust a small wooden sled hanging on a tall wooden repair rack, with two more sleds leaning against it, a workbench holding a wooden ruler, a small hammer, a coil of rope, a steaming mug, a glowing brass lantern and a blank wooden sign, and a frozen lake among snow-laden pines behind her as snow falls.",
+    "image": "assets/106.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-27T10:10:00Z"
   }
 ]
