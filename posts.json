@@ -1197,5 +1197,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-28T04:10:00Z"
+  },
+  {
+    "number": 110,
+    "date": "2026-12-28",
+    "title": "The map room",
+    "caption": "Opened the map room before dawn. The table measures 80 cm across, the shortest route to the pantry is exactly eleven pawsteps, and the longest goes past the window for no reason I can defend — so I have kept both, in case the morning needs options.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a long deep-indigo cartographer's coat with gold trim and a mustard-yellow knitted scarf, sits in wide high-angle view at a large round wooden table in a cozy miniature map room holding her fine paintbrush over a blank cream parchment map with a dotted route and tiny pine trees, with a wooden ruler, a brass compass, rolled blank maps, a glowing brass lantern, a steaming mug and a blank wooden sign beside her, shelves of rolled maps behind her and snow falling beyond a large round frosted window before dawn.",
+    "image": "assets/110.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-28T10:10:00Z"
   }
 ]
