@@ -1208,5 +1208,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-28T10:10:00Z"
+  },
+  {
+    "number": 111,
+    "date": "2026-12-28",
+    "title": "The mitten exchange",
+    "caption": "Opened the mitten exchange this morning. The rack holds exactly twenty-two mittens, the smallest measures 5 cm, and twenty-one of them are lefts — so I have declared the one right mitten the manager and given it the warmest peg.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a forest-green quilted parka with a cream fur-trimmed hood resting on her back, plum knitted mittens and brown boots with her fine paintbrush tucked into her parka pocket, stands upright in medium three-quarter view in a snowy pine lane on a bright winter morning reaching up to hang a small mustard-yellow mitten on a tall wooden peg rack at a tiny outdoor mitten exchange stall hung with colourful knitted mittens, with a wooden counter holding a wooden ruler, a steaming mug, a glowing brass lantern and a blank wooden sign beside her as snow falls among snow-laden pines.",
+    "image": "assets/111.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-28T16:10:00Z"
   }
 ]
