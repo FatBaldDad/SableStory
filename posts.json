@@ -1263,5 +1263,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-29T16:10:00Z"
+  },
+  {
+    "number": 116,
+    "date": "2026-12-29",
+    "title": "The signal station",
+    "caption": "Opened the signal station for the afternoon. The red flag measures 18 cm, the green one is exactly one paw shorter, and the valley has not answered yet — so I have raised both, which in my code means “kettle’s on, come up when ready.”",
+    "alt": "Sable, a near-black sable seen from behind wearing a long deep-plum signal-keeper's coat with cream trim, a cream knitted scarf, cream earmuffs and brown boots with her fine paintbrushes tucked into her coat pocket, stands small in a wide view on a round wooden platform at a tiny hilltop signal station beside a tall wooden mast flying a rust-red flag and a sage-green flag, with a glowing brass lantern, a steaming mug on a stool, a wooden ruler and a blank wooden sign beside her, overlooking a vast snowy valley of pines and tiny cabins as snow falls on a bright winter afternoon.",
+    "image": "assets/116.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-29T22:10:00Z"
   }
 ]
