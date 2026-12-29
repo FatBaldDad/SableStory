@@ -1241,5 +1241,16 @@
     "width": 1600,
     "height": 1600,
     "scheduledFor": "2026-12-29T04:10:00Z"
+  },
+  {
+    "number": 114,
+    "date": "2026-12-29",
+    "title": "The weather station",
+    "caption": "Opened the weather station before dawn. The gauge reads exactly 14 cm of new snow, the wind vane is pointing at the hut, which is not a direction I recognize, and the forecast is snow until further notice — so I have logged it, underlined it, and put the kettle on.",
+    "alt": "Sable, a near-black sable with amber eyes wearing a one-piece mustard-yellow hooded snowsuit with the hood resting on her back, cream earmuffs, cream mittens and brown boots with her fine paintbrush tucked into her snowsuit pocket, stands upright in wide low-angle view in a snowy pine clearing before dawn reaching up to brush snow from the top of a tall wooden snow-gauge post with blank tick marks, beside a small wooden weather hut with a round frosted window, a brass wind vane on its snowy roof, a glowing brass lantern, a steaming mug on a stool and a blank wooden sign as snow falls among snow-laden pines.",
+    "image": "assets/114.webp",
+    "width": 1600,
+    "height": 1600,
+    "scheduledFor": "2026-12-29T10:10:00Z"
   }
 ]
